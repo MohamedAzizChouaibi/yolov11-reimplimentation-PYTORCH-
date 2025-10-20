@@ -1,0 +1,30 @@
+depth_multiple: 0.33
+width_multiple: 0.50
+strides: [8, 16, 32]
+# anchors can be set to 'auto' to recompute using k‑means
+anchors: auto
+# default image size
+img_size: 640
+hyp:
+  # initial learning rate
+  lr0: 0.01
+  # learning rate factor at epoch end (for cosine LR)
+  lrf: 0.2
+  # momentum for SGD
+  momentum: 0.937
+  # weight decay
+  weight_decay: 0.0005
+  # number of warmup epochs
+  warmup_epochs: 3.0
+  # loss weights
+  box: 0.05
+  cls: 0.5
+  obj: 1.0
+  dfl: 1.0
+  # HSV augmentation
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  # mosaic and mixup probabilities
+  mosaic: 1.0
+  mixup: 0.1

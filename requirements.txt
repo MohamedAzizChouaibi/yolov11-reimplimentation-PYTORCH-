@@ -1,0 +1,8 @@
+torch>=2.2
+torchvision>=0.15
+PyYAML>=6.0
+tqdm>=4.64
+numpy>=1.23
+Pillow>=9.5
+opencv-python>=4.8
+tensorboard>=2.14

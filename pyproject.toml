@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yolo11"
+version = "0.1.0"
+description = "Minimal YOLOv11-style object detector implemented from scratch in PyTorch"
+authors = [ { name = "OpenAI Assistant", email = "" } ]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+    "torchvision>=0.15",
+    "PyYAML>=6.0",
+    "tqdm>=4.64",
+    "numpy>=1.23",
+    "Pillow>=9.5",
+    "opencv-python>=4.8",
+    "tensorboard>=2.14",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["yolo*"]
